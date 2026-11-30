@@ -221,9 +221,4 @@ The home page loads entries in the browser, so newly published entries appear wi
 - Photos linked by URL depend on the remote site staying online.
 
 
-
-| Name | Role |
-| --- | --- |
-| [Your name] | Creator, developer, and curator of the archive |
-
-Built in ICT 340 (Vibe Coding, Fall 2026) at the American University of Phnom Penh.
+Built in ICT 340 (Vibe Coding, Fall 2026) at the American University of Phnom Penh
