@@ -220,11 +220,7 @@ The home page loads entries in the browser, so newly published entries appear wi
 - The hero images, the page background image, and the navbar avatars load from external websites. If those links break, the images will not show.
 - Photos linked by URL depend on the remote site staying online.
 
-## Screenshots
 
-Screenshots have not been added yet. Before final submission, add images of the home page, an entry page, the contribution form, and the review queue to a `docs/screenshots/` folder, then link them here.
-
-## Contributors
 
 | Name | Role |
 | --- | --- |
