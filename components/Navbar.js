@@ -4,8 +4,6 @@ import Link from "next/link";
 import collection from "../collection.config.js";
 import { createClient } from "../lib/supabase/client.js";
 
-// Glassy look matches the search bar on the home page: translucent
-// background + backdropFilter blur + soft border/shadow.
 const styles = {
   nav: {
     position: "sticky",
@@ -79,9 +77,7 @@ const styles = {
   },
 };
 
-// A randomly generated-looking avatar, stable per user (seeded from the
-// email/id so it does not change on every reload). DiceBear is a free
-// avatar API — this is just an <img> URL, no package or upload involved.
+// A randomly generated-looking avatar
 function avatarUrl(user) {
   const seed = encodeURIComponent(user.email || user.id);
   return `https://api.dicebear.com/9.x/adventurer/svg?seed=${seed}`;
@@ -184,17 +180,11 @@ export default function Navbar() {
     } catch {
       // Ignored on purpose: the local session is cleared either way.
     }
-
-    // Full navigation, not router.push: this drops all in-memory page data
-    // from the previous account, and the public archive then loads as an
-    // anonymous visitor (published entries only).
     window.location.assign("/");
   }
 
   return (
     <nav className="site-nav" style={styles.nav}>
-      {/* Left side: the archive name. Swap this <Link> for an <img> or
-          logo component later without touching the right side. */}
       <Link
         href="/"
         style={styles.brand}
@@ -213,9 +203,6 @@ export default function Navbar() {
         </Link>
 
         {isLoading ? null : user ? (
-          // Signed in: Sign up is replaced by the profile avatar button (just the
-          // generated avatar, no label) and Log in is replaced by Log out.
-          // Signed-in users also get a link to their own entries.
           <>
             <Link
               href="/my-entries"

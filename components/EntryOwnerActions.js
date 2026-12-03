@@ -74,15 +74,6 @@ const styles = {
   },
 };
 
-// Props: the entry's slug (route key), its primary key `id`, and owner
-// (auth user id). The buttons are shown only while the signed-in user owns
-// this entry — visibility is UI convenience, NOT security. Row Level
-// Security remains the real enforcement for the UPDATE/DELETE, which is why
-// both flows verify the affected rows.
-//
-// `compact` renders a smaller button pair sized for the entry cards, and
-// `onDeleted` replaces the default navigate-home behaviour (e.g. to reload
-// the archive so a deleted card disappears immediately).
 export default function EntryOwnerActions({ id, slug, owner, compact = false, onDeleted }) {
   const router = useRouter();
   const [user, setUser] = useState(null);

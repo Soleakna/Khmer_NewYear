@@ -1,8 +1,6 @@
 
 import { STATUS_LABELS } from "../lib/statusLabels.js";
 
-// Colours per status, tuned for the small pill. The labels themselves live in
-// lib/statusLabels.js so every page in the archive shows the same wording.
 const STATUS_STYLES = {
   pending: { background: "#FEF3C7", color: "#92400E" },
   published: { background: "#DCFCE7", color: "#166534" },

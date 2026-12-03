@@ -1,8 +1,4 @@
 
-/* Warm glass search bar on the home page. It shares the same content
-   container as the card grid and spans its full width, so its left and
-   right edges line up exactly with the first and third archive cards on
-   desktop, tablet, and mobile. */
 .search-box {
   position: relative;
   width: 100%;
